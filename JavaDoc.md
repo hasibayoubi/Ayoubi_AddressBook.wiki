@@ -1,1 +1,1 @@
-Link for [JavaDoc] (https://hasibayoubi.github.io/Ayoubi_AddressBook/)
+Link for [JavaDoc](https://hasibayoubi.github.io/Ayoubi_AddressBook/)

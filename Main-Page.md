@@ -1,4 +1,4 @@
-*Section A: Description*
+# Section A: Description
 
 A.1) State of System:
 The system consists of several classes designed to manage an address book through a text-based user interface and everything seems to work fine.
@@ -13,14 +13,14 @@ Provides a text-based user interface for managing the address book. The Menu cla
 4.	AddressBookApplication:
 Initializes the Address Book Application, including the AddressBook and Menu, and starts the user interaction process. It primarily serves as an entry point for the application.
 
-**Section B:** JavaDoc is uploaded to the Github pages
+# Section B: [JavaDoc](https://hasibayoubi.github.io/Ayoubi_AddressBook/)
 
-**Section C:** UML/Design: contains the following
+# Section C: UML/Design: contains the following
 •	C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
 
 <img width="379" alt="image" src="https://github.com/hasibayoubi/Ayoubi_AddressBook/assets/82474817/131ea0d0-7c51-41d3-9c62-3799d1670d0c">
 
-**Section D:** Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a Word document) for the following cases:
+# Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a Word document) for the following cases:
 •	D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file.
 
 <img width="468" alt="image" src="https://github.com/hasibayoubi/Ayoubi_AddressBook/assets/82474817/f4fb6205-49ca-426a-b721-ed91ff465e52">

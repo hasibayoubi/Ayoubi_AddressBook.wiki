@@ -18,7 +18,7 @@ Initializes the Address Book Application, including the AddressBook and Menu, an
 **Section C:** UML/Design: contains the following
 •	C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
 
-<img width="379" alt="image" src="https://github.com/hasibayoubi/Ayoubi_AddressBook/assets/82474817/131ea0d0-7c51-41d3-9c62-3799d1670d0c">
+<img width="468" alt="image" src="https://github.com/hasibayoubi/Ayoubi_AddressBook/assets/82474817/131ea0d0-7c51-41d3-9c62-3799d1670d0c">
 
 **Section D:** Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a Word document) for the following cases:
 •	D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file.

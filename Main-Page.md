@@ -1,4 +1,4 @@
-**Section A: Description**
+*Section A: Description*
 
 A.1) State of System:
 The system consists of several classes designed to manage an address book through a text-based user interface and everything seems to work fine.

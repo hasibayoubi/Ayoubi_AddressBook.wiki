@@ -1,14 +1,14 @@
 # Section A: Description
 
-A.1) State of System:
+**A.1)** State of System:
 The system consists of several classes designed to manage an address book through a text-based user interface and everything seems to work fine.
 
-A.2) List of Classes:
-1.	AddressBook:
+**A.2)** List of Classes:
+**1.**	AddressBook:
 Manages a list of AddressEntry objects representing the address book. The AddressBook class uses an ArrayList to store AddressEntry objects which provides O(1) average case time complexity for addition and removal operations. In addition, it utilizes streams for filtering and sorting entries, which typically have O(n) time complexity. Lastly, loading entries from a file involves reading each line and splitting it into parts, resulting in linear time complexity O(n).
-2.	AddressEntry:
+**2.**	AddressEntry:
 Represents an entry in the address book which stores various details of an individual's address. The AddressEntry class uses instance variables to store address details. Getter and setter methods provide O(1) time complexity for accessing individual fields.
-3.	Menu:
+**3.**	Menu:
 Provides a text-based user interface for managing the address book. The Menu class utilizes a Scanner for user input, which generally has O(1) time complexity for basic input operations. Menu options are implemented using a switch statement, which typically has O(1) time complexity for each case. In addition, operations like adding, removing, finding, and listing entries involve iterating through the list of entries which results in O(n) time complexity. Moreover, Loading entries from a file and removing entries based on last name involve reading each line or searching through the list of entries, resulting in linear time complexity O(n). 
 4.	AddressBookApplication:
 Initializes the Address Book Application, including the AddressBook and Menu, and starts the user interaction process. It primarily serves as an entry point for the application.
